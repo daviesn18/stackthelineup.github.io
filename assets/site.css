@@ -96,7 +96,7 @@ p { margin: 0; text-wrap: pretty; }
 .brand {
   display: flex; align-items: center; gap: 11px;
   font-weight: 700; font-size: 17px; color: var(--label-primary);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.02em; white-space: nowrap;
 }
 .brand:hover { text-decoration: none; }
 .brand img { width: 32px; height: 32px; border-radius: 8px; box-shadow: var(--shadow-sm); }
@@ -443,6 +443,11 @@ section { padding: 92px 0; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .support-cards { grid-template-columns: 1fr; }
   section { padding: 64px 0; }
+}
+@media (max-width: 960px) {
+  /* Not wide enough for every link: the ones to home page sections go first. */
+  .nav-links > a[href*="#"] { display: none; }
+  .nav-links { gap: 20px; }
 }
 @media (max-width: 620px) {
   /* Phones keep only Log in from the nav row (the hero has the App Store badge). */
