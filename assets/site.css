@@ -455,3 +455,6 @@ section { padding: 92px 0; }
   .nav-links.compact { display: flex; gap: 14px; }
   body { font-size: 17px; }
 }
+
+/* The web app has no phone layout yet, so phones only get the App Store button. */
+@media (max-width: 640px) { .hero-web { display: none; } }
