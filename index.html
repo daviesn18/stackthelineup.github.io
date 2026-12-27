@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Stack the Lineup — Fair-Play Lineup &amp; Position Builder for Youth Baseball &amp; Softball</title>
-<meta name="description" content="Stack the Lineup is the lineup app for youth baseball and softball coaches, on iPhone, iPad and the web. Build fair-play batting orders, auto-fill defensive positions by inning, track playing-time equity, and export a clean lineup PDF for the field. Free to start, Pro is $9.99 a year with a 7-day free trial." />
+<meta name="description" content="Stack the Lineup is the lineup app for youth baseball and softball coaches, on iPhone, iPad and the web, with Android coming soon. Build fair-play batting orders, auto-fill defensive positions by inning, track playing-time equity, and export a clean lineup PDF for the field. Free to start, Pro is $9.99 a year with a 7-day free trial." />
 <link rel="canonical" href="https://www.stackthelineup.com/" />
 <meta name="theme-color" content="#1B2C5D" />
 
@@ -24,8 +24,8 @@
 <link rel="icon" href="assets/app-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/home.css" />
 
 <!-- Structured data: the app -->
 <script type="application/ld+json">
@@ -65,402 +65,285 @@
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav" aria-label="Primary">
-    <a class="brand" href="/">
-      <img src="assets/app-icon.png" alt="Stack the Lineup app icon" />
-      Stack the Lineup
-    </a>
-    <div class="nav-links">
+<header class="site-head">
+  <nav aria-label="Primary">
+    <a class="brand" href="/"><img src="assets/home/icon.webp" width="38" height="38" alt="Stack the Lineup home" /><span>Stack the Lineup</span></a>
+    <div class="links">
       <a href="#features">Features</a>
+      <a href="#devices">Devices</a>
       <a href="#pricing">Pricing</a>
-      <a href="#reviews">Reviews</a>
-      <a href="/faq">FAQ</a>
-      <a href="/support">Support</a>
-      <a class="btn btn-outline btn-sm nav-login" href="https://app.stackthelineup.com">Log in</a>
-      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245">Download</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a href="https://app.stackthelineup.com">Log in</a>
+      <a class="solid wide-only" href="https://app.stackthelineup.com">Start free</a>
+      <a class="solid narrow-only" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245">Get the app</a>
     </div>
   </nav>
 </header>
 
+<main>
+
 <!-- ===================== HERO ===================== -->
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <span class="eyebrow"><span class="dot"></span> For baseball &amp; softball coaches</span>
-      <h1 id="hero-title">Fair lineups.<br />Every <span class="accent">inning</span>.<br />Every kid.</h1>
-      <p class="hero-sub">Build your batting order, auto-fill defensive positions, and keep playing time fair — all before you reach the field. No spreadsheets. No ads.</p>
-      <div class="hero-cta">
-        <a class="appstore-btn" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245" aria-label="Download on the App Store">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 12.78c-.02-2.18 1.78-3.23 1.86-3.28-1.01-1.48-2.59-1.69-3.15-1.71-1.34-.14-2.62.79-3.3.79-.68 0-1.73-.77-2.84-.75-1.46.02-2.81.85-3.56 2.16-1.52 2.64-.39 6.54 1.09 8.68.72 1.05 1.58 2.22 2.71 2.18 1.09-.04 1.5-.7 2.81-.7 1.31 0 1.68.7 2.83.68 1.17-.02 1.91-1.06 2.62-2.12.83-1.21 1.17-2.39 1.19-2.45-.03-.01-2.28-.87-2.3-3.46zM14.2 6.18c.6-.73 1.01-1.74.9-2.75-.87.04-1.92.58-2.54 1.3-.55.64-1.04 1.67-.91 2.65.97.08 1.96-.49 2.55-1.2z"/></svg>
-          <span class="as-text"><span class="as-small">Download on the</span><span class="as-big">App Store</span></span>
-        </a>
-        <a class="btn btn-ghost hero-web" href="https://app.stackthelineup.com">Start free in your browser</a>
-      </div>
-      <div class="hero-meta">
-        <span class="pip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 5.0 average rating</span>
-        <span class="pip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> iPhone, iPad &amp; web</span>
-        <span class="pip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg> 7-day free trial</span>
-      </div>
+<section class="hero navy" id="top">
+  <div class="hero-text">
+    <h1><span>Fair lineups.</span> Every inning. Every kid.</h1>
+    <p>Set the batting order, fill every position and check your league’s fair play rules, on your phone, your tablet or your laptop. For youth baseball and softball coaches.</p>
+    <div class="cta">
+      <a class="btn wide-only" href="https://app.stackthelineup.com">Start free in your browser</a>
+      <a class="store" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245"><img src="assets/home/app-store-badge.svg" width="168" height="56" alt="Download on the App Store" /></a>
+      <span class="wide-only"><span class="soon-btn"><span class="two-line"><small>Coming soon to</small>Android</span></span></span>
     </div>
-    <div class="hero-phone">
-      <div class="hero-glow"></div>
-      <img src="assets/screen-autofill.png" alt="Stack the Lineup Auto-Fill Positions screen showing inning-by-inning defensive assignments on an iPhone" style="position:relative;z-index:1;" />
-    </div>
+    <p class="also narrow-only">Also on the web, from any computer. Android coming soon.</p>
+    <p class="fine">Free to use. No ads. 5.0 on the App Store.</p>
   </div>
-  <div class="stitch"></div>
+  <div class="trio">
+    <div class="browser"><img src="assets/home/web-field.webp" srcset="assets/home/web-field-900.webp 900w, assets/home/web-field.webp 1800w" sizes="(max-width: 860px) 100vw, 920px" width="1800" height="1012" alt="The web app showing inning 5 on a diamond, with every position filled and Fair play OK" /></div>
+    <div class="phone left"><div><img src="assets/home/iphone-field.webp" width="700" height="1520" alt="Inning 1 positions on iPhone" /></div></div>
+    <div class="phone android right"><div><img src="assets/home/android-summary.webp" width="700" height="1556" alt="Position summary on Android, every player by inning" /></div></div>
+    <span class="tag soon">Android coming soon</span>
+  </div>
 </section>
+<div class="stitch" aria-hidden="true"></div>
 
-<!-- ===================== LEAGUES ===================== -->
-<div class="leagues">
-  <div class="leagues-inner wrap">
-    <p>Built for the leagues you coach in</p>
-    <div class="leagues-row">
-      <span class="league-chip">Little League</span>
-      <span class="league-chip">Cal Ripken</span>
-      <span class="league-chip">Babe Ruth</span>
-      <span class="league-chip">JBO</span>
-      <span class="league-chip">Travel Ball</span>
-      <span class="league-chip">Rec Softball</span>
+<!-- ===================== DEVICES ===================== -->
+<section id="devices">
+  <div class="inner">
+    <div class="head">
+      <h2>Start it on one screen, finish it on another</h2>
+      <p class="lede">Your teams follow you across all your devices.</p>
     </div>
-  </div>
-</div>
-
-<!-- ===================== FEATURES (alternating) ===================== -->
-<section id="features">
-  <div class="section-head">
-    <span class="kicker">Everything for game day</span>
-    <h2>Set your lineup in minutes, not a spreadsheet</h2>
-    <p>Stack the Lineup handles the math of fair play so you can focus on coaching. Plan it at the kitchen table, bring the PDF to the dugout.</p>
-  </div>
-
-  <!-- Feature 1: Auto-Fill -->
-  <div class="feature-row">
-    <div class="feature-text">
-      <span class="feature-badge" style="background:var(--pos-infield-tint);color:var(--ios-blue);">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M13 2 3 14h7l-1 8 11-13h-8z"/></svg> Auto-Fill · Pro
-      </span>
-      <h3>Auto-fill positions for the whole game</h3>
-      <p>Tap the bolt and the app fills every open defensive spot while checking each fair-play rule. Fill a single inning or the whole game at once, or type what you want and it works around that.</p>
-      <ul class="feature-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Already-assigned positions are never overwritten</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Honors each player's position preferences</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Balances infield, outfield, and bench time</li>
-      </ul>
+    <div class="tabs" role="tablist" aria-label="Choose a device">
+      <button type="button" role="tab" id="tab-web" aria-controls="panel-web">Web</button>
+      <button type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone">iPhone</button>
+      <button type="button" role="tab" id="tab-ipad" aria-controls="panel-ipad">iPad</button>
+      <button type="button" role="tab" id="tab-android" aria-controls="panel-android">Android (coming soon)</button>
     </div>
-    <div class="feature-media">
-      <div class="media-card">
-        <img src="assets/screen-autofill.png" alt="Auto-Fill Positions popover offering to fill this inning or innings one through six on the Stack the Lineup Positions tab" />
+    <div class="split panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
+      <div class="copy">
+        <h3>Plan the whole game from your computer</h3>
+        <ul class="checks">
+          <li>Click a spot and type a name to fill it</li>
+          <li>Drag names to swap players, or onto the bench</li>
+          <li>Nothing to install. Need a break at work? From across the office, it looks like a spreadsheet.</li>
+        </ul>
       </div>
+      <div><div class="browser"><img src="assets/home/web-grid.webp" srcset="assets/home/web-grid-900.webp 900w, assets/home/web-grid.webp 1800w" sizes="(max-width: 860px) 100vw, 760px" width="1800" height="1012" alt="The web app showing seven innings by position with Fair play OK" loading="lazy" /></div></div>
     </div>
-  </div>
-
-  <!-- Feature 2: Position preferences -->
-  <div class="feature-row flip">
-    <div class="feature-text">
-      <span class="feature-badge" style="background:var(--pref-strength-bg);color:var(--pref-strength-fg);">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> Position preferences · Pro
-      </span>
-      <h3>Tell the app where each kid belongs</h3>
-      <p>Tag every player by position: their strengths, where they're capable, an emergency-only spot, and positions they should never play. Auto-Fill follows your call.</p>
-      <ul class="feature-list">
-        <li><span style="display:inline-flex;gap:6px"><span style="background:var(--pref-strength-bg);color:var(--pref-strength-fg);font-size:12px;font-weight:600;padding:2px 8px;border-radius:5px">Strength</span></span> Prioritized first when filling spots</li>
-        <li><span style="display:inline-flex;gap:6px"><span style="background:var(--pref-capable-bg);color:var(--pref-capable-fg);font-size:12px;font-weight:600;padding:2px 8px;border-radius:5px">Capable</span></span> Solid backup options</li>
-        <li><span style="display:inline-flex;gap:6px"><span style="background:var(--pref-emergency-bg);color:var(--pref-emergency-fg);font-size:12px;font-weight:600;padding:2px 8px;border-radius:5px">Emergency</span></span> Used only as a last resort</li>
-        <li><span style="display:inline-flex;gap:6px"><span style="background:var(--pref-never-bg);color:var(--pref-never-fg);font-size:12px;font-weight:600;padding:2px 8px;border-radius:5px">Never</span></span> Off the table, always</li>
-      </ul>
-    </div>
-    <div class="feature-media">
-      <div class="media-card green">
-        <img src="assets/screen-players.png" alt="Players tab showing roster with position preference tags such as Strength, Capable, Emergency, and Never for each player" />
+    <div class="split panel" id="panel-iphone" role="tabpanel" aria-labelledby="tab-iphone">
+      <div class="copy">
+        <h3>Fix the lineup from the parking lot</h3>
+        <ul class="checks">
+          <li>Your next game on the Home Screen</li>
+          <li>Ask Siri for your team’s rules or last game’s recap</li>
+          <li>Works with no signal at the field</li>
+        </ul>
       </div>
+      <div><div class="pair"><div class="phone"><div><img src="assets/home/iphone-summary.webp" width="700" height="1520" alt="Position summary on iPhone, every player by inning" loading="lazy" /></div></div><div class="phone"><div><img src="assets/home/iphone-widget.webp" width="700" height="1520" alt="The Stack the Lineup widget on an iPhone Home Screen" loading="lazy" /></div></div></div></div>
     </div>
-  </div>
-
-  <!-- Feature 3: Position summary / fair play -->
-  <div class="feature-row">
-    <div class="feature-text">
-      <span class="feature-badge" style="background:var(--pos-outfield-tint);color:var(--ios-green);">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 4 6v5c0 4.5 3.4 8.3 8 10 4.6-1.7 8-5.5 8-10V6z"/><path d="M9 12l2 2 4-4"/></svg> Fair-play warnings
-      </span>
-      <h3>See the whole game at a glance</h3>
-      <p>The position summary shows every inning and every spot in one grid. Fair-play warnings flag missing infield innings, back-to-back bench, and overuse before the first pitch.</p>
-      <ul class="feature-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> By Player, By Position, and Pitching views</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Catcher-to-pitcher checks, plus rest days with Pro</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Green light when everyone meets fair play</li>
-      </ul>
-    </div>
-    <div class="feature-media">
-      <div class="media-card">
-        <img src="assets/screen-summary.png" alt="Position Summary grid showing every defensive position by inning with a confirmation that all players meet fair play requirements" />
+    <div class="split panel" id="panel-ipad" role="tabpanel" aria-labelledby="tab-ipad">
+      <div class="copy">
+        <h3>See the roster, the field and fair play at once</h3>
+        <ul class="checks">
+          <li>Batting order on the left, playing time on the right</li>
+          <li>Every inning by position, on one screen</li>
+          <li>Works with no signal at the field</li>
+        </ul>
       </div>
+      <div><div class="tablet"><img src="assets/home/ipad-field.webp" srcset="assets/home/ipad-field-900.webp 900w, assets/home/ipad-field.webp 1700w" sizes="(max-width: 860px) 100vw, 760px" width="1700" height="1276" alt="iPad dashboard with batting order, field and playing time side by side" loading="lazy" /></div></div>
+    </div>
+    <div class="split panel" id="panel-android" role="tabpanel" aria-labelledby="tab-android">
+      <div class="copy">
+        <span class="tag soon">Coming soon</span>
+        <h3>The same four tabs, coming to Android</h3>
+        <ul class="checks">
+          <li>Players, Lineup, Positions and History, where iPhone coaches expect them</li>
+          <li>Lineup changes save when your signal comes back</li>
+          <li>Until then, use the web app on any computer</li>
+        </ul>
+      </div>
+      <div><div class="pair"><div class="phone android"><div><img src="assets/home/android-field.webp" width="700" height="1556" alt="Inning 3 positions on Android" loading="lazy" /></div></div><div class="phone android"><div><img src="assets/home/android-preferences.webp" width="700" height="1556" alt="Position preferences for a player on Android" loading="lazy" /></div></div></div></div>
     </div>
   </div>
 </section>
+<script>
+  (function () {
+    var tabs = [].slice.call(document.querySelectorAll('[role="tab"]'));
+    function pick(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { pick(t); });
+      t.addEventListener('keydown', function (e) {
+        var to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        var next = tabs[(to + tabs.length) % tabs.length];
+        pick(next); next.focus();
+      });
+    });
+    document.documentElement.classList.add('js');
+    pick(tabs[window.matchMedia('(max-width: 640px)').matches ? 1 : 0]);
+  })();
+</script>
 
-<!-- ===================== MINI FEATURE GRID ===================== -->
-<section class="section-grouped">
-  <div class="section-head">
-    <span class="kicker">More in the app</span>
-    <h2>The whole coaching toolkit</h2>
-  </div>
-  <p class="mini-hint" aria-hidden="true">Hover or tap a card to see the screen</p>
-  <div class="mini-grid">
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the PDF export screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-          <h4>PDF exports for the field</h4>
-          <p>Print the batting order for free. Pro adds the Coaches Guide, with every inning and position on one page.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+<!-- ===================== FEATURES ===================== -->
+<section id="features" class="gray">
+  <div class="inner features">
+    <h2>The fair play math, done before you leave the house</h2>
+
+    <div class="card split">
+      <div class="copy">
+        <span class="tag free">Free</span>
+        <h3>Know every kid is getting a fair shot</h3>
+        <p>Set your league’s rules once and every inning gets checked. If Eli sits twice in a row or comes up short in the field, you’ll see it while there’s still time to fix it.</p>
+      </div>
+      <div class="bleed"><div class="browser"><img src="assets/home/web-issues.webp" srcset="assets/home/web-issues-900.webp 900w, assets/home/web-issues.webp 1800w" sizes="(max-width: 860px) 100vw, 760px" width="1800" height="1012" alt="Web app grid of seven innings with two fair play issues: back-to-back bench and under three fielding innings for Eli P." loading="lazy" /></div></div>
+    </div>
+
+    <div class="cards">
+      <div class="card crop">
+        <div class="copy">
+          <span class="tag pro">Pro</span>
+          <h3>Tell Auto-Fill what you want</h3>
+          <p>Type “Jake pitches the first two innings, keep Marcus off catcher.” It fills the rest of the game around that and leaves the spots you’ve already set alone.</p>
         </div>
-        <div class="flip-back" style="--tint:var(--ios-blue)">
-          <img src="assets/screen-pdf.png" alt="Coaches Guide PDF export showing the batting order and inning-by-inning defensive grid for the Rockhounds" />
-          <span class="flip-back-label">Coaches Guide PDF</span>
+        <div class="shot"><div class="phone"><div><img src="assets/home/iphone-autofill.webp" width="700" height="1520" alt="Auto-Fill on iPhone with typed instructions" loading="lazy" /></div></div></div>
+      </div>
+      <div class="card crop">
+        <div class="copy">
+          <span class="tag pro">Pro</span>
+          <h3>It knows the pitch count rules so you don’t have to</h3>
+          <p>Limits and rest days change with a kid’s age and how much they threw. Little League’s rules are built in, so you just log the count. Jake threw 55, so he can’t pitch again until Tuesday.</p>
         </div>
+        <div class="shot bottom"><div class="phone"><div><img src="assets/home/iphone-pitching.webp" width="700" height="1520" alt="Pitching view on iPhone. Jake Rivera is available Tuesday" loading="lazy" /></div></div></div>
       </div>
     </div>
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the game history screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 1 0 6 5.3L3 8"/><path d="M12 7v5l4 2"/></svg></div>
-          <h4>Game history &amp; season stats</h4>
-          <p>With Pro, archive each game when it ends. Track innings played, bench time, and position spread across the whole season.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="flip-back" style="--tint:var(--ios-teal)">
-          <img src="assets/screen-history.png" alt="History tab showing each player's innings, bench, infield, and outfield totals with a per-position breakdown across five games" />
-          <span class="flip-back-label">Season stats by player</span>
-        </div>
+
+    <div class="card split guide">
+      <div class="copy">
+        <span class="tag pro">Pro</span>
+        <h3>Print it and leave the phone in your bag</h3>
+        <p>The Coaches Guide puts every inning, every position and every pitch count on one page for the dugout fence.</p>
       </div>
+      <img src="assets/home/coaches-guide.webp" width="1400" height="952" alt="Printed Coaches Guide for Ridgeview Rockets vs. Mudcats" loading="lazy" />
     </div>
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the batting order screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h7l2 3h9v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M3 7V5a1 1 0 0 1 1-1h4l2 3"/></svg></div>
-          <h4>Batting order, drag to reorder</h4>
-          <p>Tap Edit, then drag any player up or down. Your batting order carries over week to week so you start ahead.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="flip-back tall" style="--tint:var(--ios-orange)">
-          <img src="assets/screen-lineup.png" alt="Lineup Builder showing the batting order with availability toggles, including an absent player toggled off, and drag handles for each player" />
-          <span class="flip-back-label">Lineup Builder</span>
-        </div>
-      </div>
-    </div>
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the GameChanger import screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9"/><path d="M3 15l4-4 4 3 5-5 5 5"/><path d="M12 19h9"/></svg></div>
-          <h4>GameChanger CSV import</h4>
-          <p>Already have your roster in GameChanger? Import it in seconds instead of typing every name and number.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="flip-back" style="--tint:var(--ios-green)">
-          <img src="assets/screen-gamechanger.png" alt="Import Your Roster sheet with step-by-step instructions to export from GameChanger and a Choose File button" />
-          <span class="flip-back-label">Import your roster</span>
-        </div>
-      </div>
-    </div>
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the multiple teams screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-purple)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v4M3 5h4M6 17v4M4 19h4"/><path d="m13 3 2.5 6.5L22 12l-6.5 2.5L13 21l-2.5-6.5L4 12l6.5-2.5z"/></svg></div>
-          <h4>Multiple teams</h4>
-          <p>Coaching more than one team? It’s free. Switch between rosters and keep each season organized on its own.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="flip-back tall" style="--tint:var(--ios-purple)">
-          <img src="assets/screen-teams.png" alt="My Teams switcher showing the Rockhounds and All-Stars rosters, the selected team highlighted with a checkmark, and an option to add a team" />
-          <span class="flip-back-label">Switch teams</span>
-        </div>
-      </div>
-    </div>
-    <div class="mini-card flip" role="button" tabindex="0" aria-label="Preview the fair play rules screen">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <div class="ic" style="background:var(--ios-indigo)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h8M16 6h4M4 12h4M12 12h8M4 18h12M18 18h2"/><circle cx="14" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></div>
-          <h4>Customize fair play rules</h4>
-          <p>Set your own bench, fielding, and battery rules. The app checks every lineup against the limits you pick, or reset to defaults anytime.</p>
-          <span class="flip-hint">See the screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="flip-back" style="--tint:var(--ios-indigo)">
-          <img src="assets/screen-fairplay.png" alt="Fair Play Rules sheet with toggles for no back-to-back bench and equal bench time, steppers for minimum fielding, infield, and outfield innings, and catcher-to-pitcher restrictions" />
-          <span class="flip-back-label">Fair Play Rules</span>
-        </div>
-      </div>
+
+    <div class="more">
+      <div><h3>Shared teams <span class="tag pro">Pro</span></h3><p>Invite your assistants. They build with you, you finalize.</p></div>
+      <div><h3>Late arrivals <span class="tag free">Free</span></h3><p>Mark a player out for an inning without breaking the counts.</p></div>
+      <div><h3>Multiple lineups <span class="tag free">Free</span></h3><p>Work on several games at once, each with its own lineup. Handy for doubleheaders.</p></div>
+      <div><h3>Templates <span class="tag free">Free</span></h3><p>Save a lineup and reuse it next week. The first one is free.</p></div>
+      <div><h3>GameChanger import <span class="tag free">Free</span></h3><p>Bring your roster and schedule instead of retyping them.</p></div>
+      <div><h3>Season stats <span class="tag pro">Pro</span></h3><p>See who still hasn’t played infield, and who sits the most.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ===================== PRICING ===================== -->
 <section id="pricing">
-  <div class="section-head">
-    <span class="kicker">Simple pricing</span>
-    <h2>Free to start. $9.99 a year to unlock it all.</h2>
-    <p>Try Pro free for 7 days. Cancel anytime.</p>
-  </div>
-  <div class="price-wrap">
-    <div class="price-card">
-      <div class="tier">Free</div>
-      <div class="price-amt">$0</div>
-      <p class="price-note">A fully working lineup builder for every team you coach.</p>
-      <ul class="price-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Full roster &amp; batting order</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Inning-by-inning position grid</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Fair-play warnings</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> As many teams as you coach</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Roster &amp; schedule import</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> One saved template &amp; the Batting Order PDF</li>
-      </ul>
+  <div class="inner pricing">
+    <div class="head">
+      <h2>Free to build a fair lineup. $9.99 a year for the rest.</h2>
+      <p class="lede">One account covers iPhone, iPad and the web, and Android when it arrives. Sign in and Pro is on all of them. No ads on either plan.</p>
     </div>
-    <div class="price-card pro">
-      <span class="pro-pill">PRO</span>
-      <div class="tier">Stack the Lineup Pro</div>
-      <div class="price-amt">$9.99 <span class="per">/year</span></div>
-      <p class="price-note">The full coaching toolkit, all season.</p>
-      <ul class="price-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Everything in Free, plus</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Auto-Fill, with instructions in your own words</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Position preferences</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Pitch counts &amp; rest days</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Shared teams for assistant coaches</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Game history &amp; season stats</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Unlimited templates</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Coaches Guide PDF</li>
-      </ul>
-      <a class="btn btn-primary" style="margin-top:24px;width:100%" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245">Start your free trial</a>
-      <p style="font-size:13px;color:var(--label-tertiary);text-align:center;margin-top:12px">Free for 7 days, then $9.99/year. Cancel anytime.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <ul class="checks">
+          <li>Batting order and inning-by-inning positions</li>
+          <li>Fair play warnings, set to your league’s rules</li>
+          <li>Roster and schedule import</li>
+          <li>As many teams as you coach</li>
+          <li>A separate lineup for each game</li>
+          <li>One saved template and the batting order PDF</li>
+        </ul>
+      </div>
+      <div class="plan paid">
+        <h3>Pro</h3>
+        <p class="price">$9.99 <span>a year</span></p>
+        <ul class="checks">
+          <li class="plain">Everything in Free, and</li>
+          <li>Auto-Fill, with instructions in your own words</li>
+          <li>Position preferences for each player</li>
+          <li>Pitch counts and rest days</li>
+          <li>Coaches Guide PDF</li>
+          <li>Shared teams. Your assistants join free</li>
+          <li>Game history and season stats</li>
+          <li>As many templates as you want</li>
+        </ul>
+        <a class="btn wide-only" href="https://app.stackthelineup.com">Try Pro free for 7 days</a>
+        <a class="btn narrow-only" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245">Try Pro free for 7 days</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== REVIEWS ===================== -->
-<section id="reviews" class="section-grouped">
-  <div class="section-head">
-    <span class="kicker">From the dugout</span>
-    <h2>Coaches got their evenings back</h2>
-    <p>Feedback from coaches who used to build lineups in a spreadsheet.</p>
-  </div>
-  <div class="quotes">
-    <figure class="quote" style="margin:0">
-      <div class="stars" aria-label="5 out of 5 stars">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-      </div>
-      <p>"I used to spend an hour the night before every game in a spreadsheet. Now it's five minutes and I go into every game with confidence."</p>
-      <figcaption class="who"><span class="av">RM</span><span><span class="nm">Coach Ryan M.</span><br /><span class="rl">Little League, 10U</span></span></figcaption>
-    </figure>
-    <figure class="quote" style="margin:0">
-      <div class="stars" aria-label="5 out of 5 stars">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-      </div>
-      <p>"The fair-play warnings are crucial for me. It catches when I forgot to give a kid an inning in the infield when I'm dead tired trying to put together a lineup."</p>
-      <figcaption class="who"><span class="av">DL</span><span><span class="nm">Coach Dana L.</span><br /><span class="rl">Cal Ripken, 8U softball</span></span></figcaption>
-    </figure>
-    <figure class="quote" style="margin:0">
-      <div class="stars" aria-label="5 out of 5 stars">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-      </div>
-      <p>"Imported my roster from GameChanger, set everyone's positions once, and now Auto-Fill does the heavy lifting. The PDF I bring to the field looks great."</p>
-      <figcaption class="who"><span class="av">TS</span><span><span class="nm">Coach Tomás S.</span><br /><span class="rl">Babe Ruth, 12U</span></span></figcaption>
-    </figure>
+<section id="reviews" class="gray">
+  <div class="inner">
+    <div class="head">
+      <h2>What coaches say</h2>
+      <p class="lede">Rated 5.0 on the App Store.</p>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>“I used to do it all in Excel and it would drive me crazy keeping track of all the lineup rules. Now this app does it for me.”</blockquote><figcaption>“Saves so much time”, App Store review</figcaption></figure>
+      <figure><blockquote>“I'm just trying to coach not stress out about fair play, lineup setting, etc. This app was the best one I found and was easy to get started.”</blockquote><figcaption>“Perfect little league coaching app”, App Store review</figcaption></figure>
+      <figure><blockquote>“I was able to make sure every kid got on the field in a meaningful way without having to keep everything in my head.”</blockquote><figcaption>“Perfect for Keeping things fair and organized”, App Store review</figcaption></figure>
+      <figure><blockquote>“I used to spend an hour the night before every game in a spreadsheet. Now it's five minutes and I go into every game with confidence.”</blockquote><figcaption>Coach Ryan M., Little League, 10U</figcaption></figure>
+      <figure><blockquote>“The fair-play warnings are crucial for me. It catches when I forgot to give a kid an inning in the infield when I'm dead tired trying to put together a lineup.”</blockquote><figcaption>Coach Dana L., Cal Ripken, 8U softball</figcaption></figure>
+      <figure><blockquote>“Imported my roster from GameChanger, set everyone's positions once, and now Auto-Fill does the heavy lifting. The PDF I bring to the field looks great.”</blockquote><figcaption>Coach Tomás S., Babe Ruth, 12U</figcaption></figure>
+    </div>
   </div>
 </section>
 
-<!-- ===================== FAQ TEASER ===================== -->
+<!-- ===================== FAQ ===================== -->
 <section id="faq">
-  <div class="section-head">
-    <span class="kicker">Questions</span>
-    <h2>Quick answers</h2>
-  </div>
-  <div class="faq-list">
-    <details class="faq-item" open>
-      <summary>How much does Stack the Lineup cost?</summary>
-      <div class="ans">Stack the Lineup is free to download and use, for as many teams as you coach. Stack the Lineup Pro is $9.99 a year and adds Auto-Fill, position preferences, pitch counts, shared teams, game history and season stats, more than one saved template, and the Coaches Guide PDF. New subscribers get a 7-day free trial.</div>
-    </details>
-    <details class="faq-item">
-      <summary>Does it work for softball too?</summary>
-      <div class="ans">Yes. Stack the Lineup works for youth baseball and softball. The positions, fair-play rules, and rotation logic apply to both, and it's used by coaches across Little League, Cal Ripken, Babe Ruth, JBO, travel, and rec leagues.</div>
-    </details>
-    <details class="faq-item">
-      <summary>What is "fair play" and how does the app help?</summary>
-      <div class="ans">Fair play means every player gets balanced time across positions and innings, instead of the same kids always sitting or always playing the infield. Stack the Lineup flags missing infield innings, back-to-back bench, catcher-to-pitcher violations, and overuse so you can fix them before the game.</div>
-    </details>
-    <details class="faq-item">
-      <summary>Which devices does it run on?</summary>
-      <div class="ans">Stack the Lineup is a native app for iPhone and iPad, and it runs in your browser at <a href="https://app.stackthelineup.com">app.stackthelineup.com</a>. It is not available on Android yet.</div>
-    </details>
-  </div>
-  <div style="text-align:center;margin-top:40px">
-    <a class="btn btn-primary" href="/faq">See all FAQs</a>
-  </div>
-</section>
-
-<!-- ===================== CTA BAND ===================== -->
-<section class="cta-band">
-  <div class="narrow">
-    <img class="icon-lg" src="assets/app-icon.png" alt="Stack the Lineup app icon" />
-    <h2>Build your next lineup tonight</h2>
-    <p>Get the app or open it in your browser, and have a fair, finished lineup before your next practice.</p>
-    <a class="appstore-btn" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245" aria-label="Download on the App Store" style="margin:0 auto">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 12.78c-.02-2.18 1.78-3.23 1.86-3.28-1.01-1.48-2.59-1.69-3.15-1.71-1.34-.14-2.62.79-3.3.79-.68 0-1.73-.77-2.84-.75-1.46.02-2.81.85-3.56 2.16-1.52 2.64-.39 6.54 1.09 8.68.72 1.05 1.58 2.22 2.71 2.18 1.09-.04 1.5-.7 2.81-.7 1.31 0 1.68.7 2.83.68 1.17-.02 1.91-1.06 2.62-2.12.83-1.21 1.17-2.39 1.19-2.45-.03-.01-2.28-.87-2.3-3.46zM14.2 6.18c.6-.73 1.01-1.74.9-2.75-.87.04-1.92.58-2.54 1.3-.55.64-1.04 1.67-.91 2.65.97.08 1.96-.49 2.55-1.2z"/></svg>
-      <span class="as-text"><span class="as-small">Download on the</span><span class="as-big">App Store</span></span>
-    </a>
-    <p style="margin:18px auto 0;font-size:16px;max-width:none">On a computer? <a href="https://app.stackthelineup.com" style="color:#fff;text-decoration:underline">Start free in your browser</a></p>
-  </div>
-</section>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="site-footer">
-  <div class="footer-grid">
+  <div class="inner faq">
+    <h2>Questions coaches ask</h2>
     <div>
-      <div class="footer-brand"><img src="assets/app-icon.png" alt="" /> Stack the Lineup</div>
-      <p>The fair-play lineup and position builder for youth baseball and softball coaches. iPhone, iPad and web.</p>
+      <details open><summary>Which devices does it run on?</summary><p>iPhone and iPad as an app, and any computer in a web browser. An Android app is coming soon. Sign in with the same account and your teams are on all of them.</p></details>
+      <details><summary>Do I need an account?</summary><p>On iPhone and iPad, no. On the web, yes. An account is free, and it’s what puts the same teams on every device. Teams you made on your iPhone before signing in move over from Edit Team, with Move to My Account.</p></details>
+      <details><summary>Does it work without a signal?</summary><p>iPhone and iPad work fully offline. The web app needs a connection.</p></details>
+      <details><summary>Does it work for softball?</summary><p>Yes. Positions, fair play rules and batting order work the same for baseball and softball, including four outfielders for younger divisions.</p></details>
+      <details><summary>I already pay for Pro on my iPhone. Do I pay again?</summary><p>No. Sign in to your account on the iPhone once and Pro turns on everywhere else.</p></details>
     </div>
-    <div class="footer-col">
-      <h5>Product</h5>
-      <a href="/#features">Features</a>
-      <a href="/#pricing">Pricing</a>
-      <a href="/#reviews">Reviews</a>
-      <a href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245">App Store</a>
-    </div>
-    <div class="footer-col">
-      <h5>Support</h5>
-      <a href="/faq">FAQ</a>
-      <a href="/support">Support</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/terms">Terms of Service</a>
-      <a href="/cdn-cgi/l/email-protection#d6a5a3a6a6b9a4a296a5a2b7b5bda2beb3babfb8b3a3a6f8b5b9bb"><span class="__cf_email__" data-cfemail="a0d3d5d0d0cfd2d4e0d3d4c1c3cbd4c8c5ccc9cec5d5d08ec3cfcd">[email&#160;protected]</span></a>
-    </div>
+    <p><a href="/faq">See all questions</a></p>
   </div>
-  <div class="footer-bottom">
-    <span>© 2026 Stack the Lineup. All rights reserved.</span>
-    <span>Made for coaches who'd rather be coaching.</span>
+</section>
+
+<!-- ===================== LAST CALL ===================== -->
+<section class="navy">
+  <div class="inner last">
+    <img src="assets/home/icon.webp" width="84" height="84" alt="" loading="lazy" />
+    <h2>Have Saturday’s lineup done tonight</h2>
+    <div class="cta">
+      <a class="btn wide-only" href="https://app.stackthelineup.com">Start free in your browser</a>
+      <a class="store" href="https://apps.apple.com/us/app/stack-the-lineup/id6760155245"><img src="assets/home/app-store-badge.svg" width="168" height="56" alt="Download on the App Store" /></a>
+      <span class="wide-only"><span class="soon-btn"><span class="two-line"><small>Coming soon to</small>Android</span></span></span>
+    </div>
+    <p class="also narrow-only">Also on the web, from any computer. Android coming soon.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <span>© 2026 Stack the Lineup</span>
+    <a href="/faq">FAQ</a>
+    <a href="/support">Support</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="/delete-account">Delete account</a>
   </div>
 </footer>
-
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-  document.querySelectorAll('.mini-card.flip').forEach(function (card) {
-    function toggle() { card.classList.toggle('is-flipped'); }
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
-    });
-  });
-</script>
 
 </body>
 </html>
